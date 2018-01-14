@@ -1,0 +1,1 @@
+Rofi theme: https://blog.sarine.nl/2017/06/11/rofi-140-sneak-preview-layout.html
